@@ -2,7 +2,7 @@
 
 ## Why bother with Flickr? 
 
-Leveraging Flicker has the advantage that Flickr takes care of storing, serving, resizing the images. Yes, pictures will be gone if Flickr is down, but its performance has been pretty great and consistent over the past years.
+Leveraging Flickr has the advantages that Flickr takes care of storing, serving, resizing the images. Yes, pictures will be gone if Flickr is down, but its performance has been pretty great and consistent over the past years.
 
 ## Explain the use of the Flickr tags. Slowly.
 
